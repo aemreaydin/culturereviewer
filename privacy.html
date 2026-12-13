@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — CultureReviewer</title>
+  <meta name="description" content="Privacy Policy explaining how CultureReviewer handles TikTok and YouTube OAuth data locally on the creator's device.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./index.html">
+        <img class="brand-mark" src="./assets/logo.jpg" alt="CultureReviewer logo" width="28" height="28">
+        <span>CultureReviewer</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="./index.html">Home</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html" aria-current="page">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal-main">
+    <div class="wrap">
+      <article class="legal-shell">
+        <h1 class="legal-title">Privacy Policy</h1>
+        <p class="legal-meta">Effective Date: 2026-12-13 · CultureReviewer Personal Studio</p>
+        <p class="legal-intro">CultureReviewer ("the Application") is a local desktop publishing studio used to upload my own film and TV review videos. This Privacy Policy explains what information the Application accesses when a TikTok or YouTube account is connected, how that information is stored locally, and how access can be revoked or deleted at any time.</p>
+
+        <section class="legal-section">
+          <h2>1. Local-First Architecture</h2>
+          <p>CultureReviewer runs directly on the creator's local desktop computer. The Application does not operate a central cloud database, does not track visitors to this static website, and does not sell, rent, or share data with third-party advertisers or data brokers.</p>
+        </section>
+
+        <section class="legal-section">
+          <h2>2. Information Accessed via TikTok APIs</h2>
+          <p>When authorized through TikTok Login Kit, the Application requests only the minimum OAuth scopes required to upload my approved review videos and view basic public post counts:</p>
+          <table class="scope-table">
+            <thead>
+              <tr>
+                <th>Scope</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>user.info.basic</code></td>
+                <td>Displays the connected TikTok nickname and avatar inside the local upload screen to confirm the destination account before posting.</td>
+              </tr>
+              <tr>
+                <td><code>video.publish</code></td>
+                <td>Queries creator publishing capabilities (<code>creator_info</code>), uploads my approved review videos from the desktop studio, and checks publish status.</td>
+              </tr>
+              <tr>
+                <td><code>video.list</code></td>
+                <td>Reads basic public metrics (view, like, comment, and share counts) for my published TikTok videos to display in the local performance view.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>CultureReviewer stores the TikTok OAuth access token and rotating refresh token strictly on the local machine so the creator does not need to sign in on every upload.</p>
+        </section>
+
+        <section class="legal-section">
+          <h2>3. Information Accessed via YouTube APIs</h2>
+          <p>When connected to a YouTube channel, CultureReviewer uses official Google OAuth tokens stored locally on the creator's machine to upload my approved YouTube Shorts and retrieve channel performance statistics for the local dashboard.</p>
+        </section>
+
+        <section class="legal-section">
+          <h2>4. How Data Is Stored &amp; Protected</h2>
+          <p>All OAuth tokens, video files, upload records, and public count snapshots remain solely on the creator's local device inside the Application's workspace folder. Network requests are sent directly over HTTPS between the local device and the official TikTok, Google/YouTube, and metadata APIs.</p>
+        </section>
+
+        <section class="legal-section">
+          <h2>5. Data Retention, Revocation &amp; Deletion</h2>
+          <p>Because all data resides locally on the creator's device, retention and deletion stay under direct control:</p>
+          <ul>
+            <li><strong>Revoke TikTok access:</strong> Open the TikTok app and go to Settings and privacy &rarr; Security &rarr; Manage app permissions, then remove CultureReviewer.</li>
+            <li><strong>Delete local data:</strong> Remove the local token file and state directory on the computer to erase all stored credentials and cached video metrics immediately.</li>
+            <li><strong>Deletion requests:</strong> For any questions or confirmation regarding data associated with CultureReviewer, email <a href="mailto:aeaydin1@gmail.com">aeaydin1@gmail.com</a>.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>6. Children's Privacy</h2>
+          <p>CultureReviewer is intended for adult content creators managing their own authorized accounts and is not directed to children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+        </section>
+
+        <section class="legal-section">
+          <h2>7. Changes to This Policy</h2>
+          <p>This Privacy Policy may be updated if the Application's integrations or API scopes change. Any updates will be posted on this page with a revised effective date.</p>
+        </section>
+
+        <section class="legal-section">
+          <h2>8. Contact</h2>
+          <p>For privacy questions or data inquiries, contact <a href="mailto:aeaydin1@gmail.com">aeaydin1@gmail.com</a>.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <hr class="section-rule">
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="brand" href="./index.html">
+          <img class="brand-mark" src="./assets/logo.jpg" alt="CultureReviewer logo" width="26" height="26">
+          <span>CultureReviewer</span>
+        </a>
+        <div class="footer-links">
+          <a href="./index.html">Home</a>
+          <a href="./terms.html">Terms of Service</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="mailto:aeaydin1@gmail.com">aeaydin1@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CultureReviewer. All rights reserved.</p>
+        <p>Release metadata via TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
